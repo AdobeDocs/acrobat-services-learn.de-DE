@@ -35,18 +35,16 @@ topic_v2:
     internal-label: Customer experience
 source-git-commit: 0110d2606056220c4236fe2f0e3afbfc112746e7
 workflow-type: tm+mt
-source-wordcount: 1391
+source-wordcount: '1391'
 ht-degree: 0%
-
 ---
-
 # Erstellen und Bearbeiten von Berichten
 
 ![Banner &quot;Use Case Hero&quot;](assets/UseCaseReportHero.jpg)
 
 In Finanz-, Bildungs-, Marketing- und anderen Branchen nutzen PDF den Austausch von Daten mit Kunden und Stakeholdern. PDF erleichtern den Austausch umfangreicher Dokumente mit Tabellen, Grafiken und interaktiven Inhalten in einem für jeden sichtbaren Format. [!DNL Adobe Acrobat Services] APIs helfen diesen Unternehmen, gemeinsam nutzbare PDF-Berichte aus Microsoft Word, Microsoft Excel, Grafiken und anderen vielfältigen Dokumentformaten zu erstellen.
 
-Angenommen, Sie [führen ein Social-Media-Tracking-Unternehmen aus](https://developer.adobe.com/document-services/use-cases/content-publishing/on-demand-report-creation). Ihre Kunden melden sich bei einem passwortgeschützten Teil Ihrer Website an, um ihre Kampagnenanalysen anzuzeigen. Oft möchten sie diese Statistiken mit ihren Führungskräften, Aktionären, Spendern oder anderen Stakeholdern teilen. Herunterladbare PDF-Dokumente sind eine großartige Möglichkeit für Ihre Kunden, Zahlen, Diagramme und mehr zu teilen.
+Angenommen, Sie [führen ein Social-Media-Tracking-Unternehmen aus](https://developer.adobe.com/document-services/use-cases/content-publishing/on-demand-report-creation). Ihre Kunden melden sich bei einem passwortgeschützten Teil Ihrer Website an, um ihre Kampagnenanalysen anzuzeigen. Oft möchten sie diese Statistiken mit ihren Führungskräften, Aktionären, Spendern oder anderen Stakeholdern teilen. Herunterladbare PDF-Dokumente sind eine großartige Möglichkeit für Ihre Kunden, Zahlen, Graf und mehr zu teilen.
 
 Durch die Integration von [PDF Services API](https://developer.adobe.com/document-services/apis/pdf-services) in Ihre Website können Sie unterwegs für jeden Kunden PDF-Berichte erstellen. Ihr könnt PDF erstellen und diese anschließend zu einem einzigen, praktischen Bericht zusammenfassen, den eure Kunden herunterladen und an ihre Stakeholder weitergeben können.
 
@@ -64,7 +62,7 @@ In diesem Tutorial lernen Sie, wie Sie das PDF Services SDK in einer Node.js- un
 
 >[!NOTE]
 >
->In diesem Tutorial geht es nicht um die Best Practices von Node.js oder wie Sie Ihre Webanwendungen schützen können. Einige Bereiche der Website sind öffentlich zugänglich, und die Benennung von Dokumenten kann nicht produktionsfreundlich sein. Um den bestmöglichen Ansatz für den Entwurf eines solchen Systems zu besprechen, fragen Sie Ihre Architekten und Ingenieure.
+>In diesem Tutorial geht es nicht um die Best Practices von Node.js oder wie Sie Ihre Webanwendungen schützen können. Einige Bereiche der Website sind für die öffentliche Verwendung gelegt, und die Benennung von Dokumenten kann nicht produktionsfreundlich sein. Um den bestmöglichen Ansatz für den Entwurf eines solchen Systems zu besprechen, fragen Sie Ihre Architekten und Ingenieure.
 
 Hier verfügen Sie über eine grundlegende Express.js-Webanwendung, die über einen Bereich für Kundenberichte und einen Administratorbereich verfügt. Diese Anwendung kann Berichte für Social-Media-Kampagnen präsentieren. Beispielsweise kann veranschaulicht werden, wie oft auf eine Werbung geklickt wird.
 
@@ -119,7 +117,7 @@ $ npm install --save @adobe/documentservices-pdftools-node-sdk
 
 Bevor Sie beginnen, müssen Sie über API-Zugangsberechtigungen verfügen, [, die auf dem Adobe &#x200B;](https://opensource.adobe.com/pdftools-sdk-docs/release/latest/index.html#getcred) kostenlos sind. Verwenden Sie Ihr [!DNL Acrobat Services]-Konto [&#x200B; sechs Monate lang kostenlos, und bezahlen Sie dann nach Bedarf](https://developer.adobe.com/document-services/pricing/main) für nur \$0,05 pro Dokumenttransaktion.
 
-Laden Sie die Archivdatei herunter und extrahieren Sie die JSON-Datei für Anmeldeinformationen und den privaten Schlüssel. Im Beispielprojekt platzieren Sie die Datei im Verzeichnis &quot;src&quot;.
+Laden Sie die Archivdatei herunter und extrahieren Sie die JSON-Datei für die Anmeldeinformationen und den privaten Schlüssel. Im Beispielprojekt platzieren Sie die Datei im Verzeichnis &quot;src&quot;.
 
 ![Screenshot des src-Verzeichnisses](assets/report_4.png)
 
@@ -213,7 +211,7 @@ console.log('Exception encountered while executing operation', err);
 }
 ```
 
-Diese Methode ist unter der Datei src/helpers/pdf.js verfügbar und wird als Teil des Modulexports angezeigt.
+Diese Methode ist unter der Datei src/helpers/pdf.js verfügbar und wird als Teil des Modulexports gelegt.
 
 ```
 try {
@@ -236,7 +234,7 @@ res.status(500).render("crash", { error: error });
 
 Dieser Code generiert einen kompilierten Bericht für mehrere Eingabedokumente. Die einzige hinzugefügte Funktion ist die `combinePdf`-Methode, die eine Liste von PDF-Dateipfadnamen verwendet und eine einzelne Ausgabe-PDF zurückgibt.
 
-Jetzt können eure Social-Media-Dashboard-Kunden relevante Berichte aus ihrem Konto auswählen und als eine praktische PDF herunterladen. Mit diesem Dashboard können sie dem Management und anderen Stakeholdern den Erfolg ihrer Kampagnen mit Daten, Tabellen und Diagrammen in einem universell leicht zu öffnenden Format anzeigen.
+Jetzt können eure Social-Media-Dashboard-Kunden relevante Berichte aus ihrem Konto auswählen und als eine praktische PDF herunterladen. Mit diesem Dashboard können sie dem Management und anderen Stakeholdern den Erfolg ihrer Kampagnen mit Daten, Tabellen und Grafen in einem universell leicht zu öffnenden Format anzeigen.
 
 ## Nächste Schritte
 
